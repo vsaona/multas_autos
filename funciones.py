@@ -13,7 +13,7 @@ def obtener_comunas_de_Chile():
         else:
             for i in range(len(keys)):
                 dic[keys[i]] = line.strip().split(",")[i]
-        comunas.append(dic)
+            comunas.append(dic)
     return comunas
 
 # Retorna una lista de diccionarios con las siguientes claves: "region_id", "nombre", "multa_base"
@@ -29,7 +29,7 @@ def obtener_regiones_de_Chile():
         else:
             for i in range(len(keys)):
                 dic[keys[i]] = line.strip().split(",")[i]
-        regiones.append(dic)
+            regiones.append(dic)
     return regiones
 
 def datos_dia(latitude,longitude):
@@ -39,8 +39,8 @@ def datos_dia(latitude,longitude):
 
 if __name__ == "__main__":
     dia = datos_dia(-33.4489, -70.6693)
-    print(type(dia))
-    print(dia)
+    #print(type(dia))
+    #print(dia)
     #print(obtener_comunas_de_Chile())
     #print(obtener_regiones_de_Chile())
 
